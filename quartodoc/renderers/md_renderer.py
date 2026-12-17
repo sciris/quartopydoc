@@ -538,7 +538,12 @@ class MdRenderer(Renderer):
                 # and not isinstance(el, layout.DocClass)
             ):
                 # Collect SummaryRow objects and render as TOC
-                attr_rows = [self.summarize(attr) for attr in raw_attrs]
+                # an attribute has no section of its own, so its row is where links
+                # to it (from the inventory, e.g. `pkg.mod.attr`) land
+                attr_rows = [
+                    self._summary_row(f"[{sanitize(attr.name)}]{{#{attr.anchor}}}", self.summarize(attr.obj))
+                    for attr in raw_attrs
+                ]
                 _attrs_table = self._render_summary_table(
                     attr_rows, self.table_style_tocs, include_headers=True
                 )

@@ -348,6 +348,13 @@ function Code(code)
     local search = build_search_object("%60" .. text .. "%60")
     local item = lookup(search)
 
+    -- a call with arguments links to the function, e.g. sim.fit(method='smc') -> sim.fit
+    local called = item == nil and unprefixed:match("^([%a_][%w_%.]*)%(.*%)$")
+    if called then
+        search = build_search_object("%60" .. called .. "%60")
+        item = lookup(search)
+    end
+
     -- determine replacement, used if no link text specified ----
     if item == nil then
         code.text = unprefixed
