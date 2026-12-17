@@ -538,10 +538,12 @@ class MdRenderer(Renderer):
                 # and not isinstance(el, layout.DocClass)
             ):
                 # Collect SummaryRow objects and render as TOC
-                # an attribute has no section of its own, so its row is where links
-                # to it (from the inventory, e.g. `pkg.mod.attr`) land
+                # an attribute documented here has no section of its own, so its row
+                # is where links to it (from the inventory, e.g. `pkg.mod.attr`) land;
+                # a Link points to a separate page, so it stays a link
                 attr_rows = [
                     self._summary_row(f"[{sanitize(attr.name)}]{{#{attr.anchor}}}", self.summarize(attr.obj))
+                    if isinstance(attr, layout.Doc) else self.summarize(attr)
                     for attr in raw_attrs
                 ]
                 _attrs_table = self._render_summary_table(

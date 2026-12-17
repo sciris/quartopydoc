@@ -93,15 +93,15 @@
   
   ## Attributes
   
-  [SOME_ATTRIBUTE](#quartodoc.tests.example_class.C.SOME_ATTRIBUTE)
+  [SOME_ATTRIBUTE]{#quartodoc.tests.example_class.C.SOME_ATTRIBUTE}
   
   :   An attribute
   
-  [some_property](#quartodoc.tests.example_class.C.some_property)
+  [some_property]{#quartodoc.tests.example_class.C.some_property}
   
   :   A property
   
-  [z](#quartodoc.tests.example_class.C.z)
+  [z]{#quartodoc.tests.example_class.C.z}
   
   :   A documented init attribute
   
@@ -173,9 +173,9 @@
   
   | Name | Description |
   | --- | --- |
-  | [SOME_ATTRIBUTE](#quartodoc.tests.example_class.C.SOME_ATTRIBUTE) | An attribute |
-  | [some_property](#quartodoc.tests.example_class.C.some_property) | A property |
-  | [z](#quartodoc.tests.example_class.C.z) | A documented init attribute |
+  | [SOME_ATTRIBUTE]{#quartodoc.tests.example_class.C.SOME_ATTRIBUTE} | An attribute |
+  | [some_property]{#quartodoc.tests.example_class.C.some_property} | A property |
+  | [z]{#quartodoc.tests.example_class.C.z} | A documented init attribute |
   
   ## Classes
   
@@ -242,9 +242,9 @@
   
   | Name | Description |
   | --- | --- |
-  | [SOME_ATTRIBUTE](#quartodoc.tests.example_class.C.SOME_ATTRIBUTE) | An attribute |
-  | [some_property](#quartodoc.tests.example_class.C.some_property) | A property |
-  | [z](#quartodoc.tests.example_class.C.z) | A documented init attribute |
+  | [SOME_ATTRIBUTE]{#quartodoc.tests.example_class.C.SOME_ATTRIBUTE} | An attribute |
+  | [some_property]{#quartodoc.tests.example_class.C.some_property} | A property |
+  | [z]{#quartodoc.tests.example_class.C.z} | A documented init attribute |
   
   ## Classes
   
@@ -319,7 +319,7 @@
   
   | Name | Description |
   | --- | --- |
-  | [a_attr](#quartodoc.tests.example.a_attr) | An attribute |
+  | [a_attr]{#quartodoc.tests.example.a_attr} | An attribute |
   
   ## Classes
   
@@ -339,7 +339,7 @@
   
   | Name | Description |
   | --- | --- |
-  | [a_attr](#quartodoc.tests.example.AClass.a_attr) | A class attribute |
+  | [a_attr]{#quartodoc.tests.example.AClass.a_attr} | A class attribute |
   
   #### Methods
   
@@ -382,7 +382,7 @@
   
   | Name | Description |
   | --- | --- |
-  | [a_attr](#quartodoc.tests.example.a_attr) | An attribute |
+  | [a_attr]{#quartodoc.tests.example.a_attr} | An attribute |
   
   ## Classes
   
@@ -402,7 +402,7 @@
   
   | Name | Description |
   | --- | --- |
-  | [a_attr](#quartodoc.tests.example.AClass.a_attr) | A class attribute |
+  | [a_attr]{#quartodoc.tests.example.AClass.a_attr} | A class attribute |
   
   ### Methods
   
