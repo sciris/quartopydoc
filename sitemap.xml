@@ -1,255 +1,255 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sciris.github.io/quartopydoc/tutorials/index.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/interlinks-autolink.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/basic-building.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/architecture.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/dev-big-picture.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/docstring-style.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/extending.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/interlinks.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/basic-content.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/dev-dataclasses.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/qpyd-cli.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.DocModule.html</loc>
-    <lastmod>2026-12-17T19:35:17.086Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/examples/index.html</loc>
+    <lastmod>2026-12-17T20:11:21.899Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/layout.ContentElement.html</loc>
-    <lastmod>2026-12-17T19:35:17.083Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.Item.html</loc>
-    <lastmod>2026-12-17T19:35:17.088Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/ast.DocstringSectionWarnings.html</loc>
-    <lastmod>2026-12-17T19:35:17.090Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/index.html</loc>
-    <lastmod>2026-12-17T19:35:17.055Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Builder.write_index.html</loc>
-    <lastmod>2026-12-17T19:35:17.075Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.Link.html</loc>
-    <lastmod>2026-12-17T19:35:17.087Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Builder.write_doc_pages.html</loc>
-    <lastmod>2026-12-17T19:35:17.076Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.823Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/preview.html</loc>
-    <lastmod>2026-12-17T19:35:17.065Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Auto.html</loc>
-    <lastmod>2026-12-17T19:35:17.060Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.794Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/Builder.create_inventory.html</loc>
-    <lastmod>2026-12-17T19:35:17.077Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.813Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/api/create_inventory.html</loc>
-    <lastmod>2026-12-17T19:35:17.078Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/api/ast.DocstringSectionWarnings.html</loc>
+    <lastmod>2026-12-17T20:11:48.835Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Builder.from_quarto_config.html</loc>
-    <lastmod>2026-12-17T19:35:17.074Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.render_annotation.html</loc>
-    <lastmod>2026-12-17T19:35:17.069Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.signature.html</loc>
-    <lastmod>2026-12-17T19:35:17.070Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.summarize.html</loc>
-    <lastmod>2026-12-17T19:35:17.070Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Builder.write_sidebar.html</loc>
-    <lastmod>2026-12-17T19:35:17.076Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.SectionElement.html</loc>
-    <lastmod>2026-12-17T19:35:17.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/collect.html</loc>
-    <lastmod>2026-12-17T19:35:17.063Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.DocAttribute.html</loc>
-    <lastmod>2026-12-17T19:35:17.085Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/examples/index.html</loc>
-    <lastmod>2026-12-17T19:34:40.357Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/about.html</loc>
-    <lastmod>2026-12-17T19:34:40.354Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.html</loc>
-    <lastmod>2026-12-17T19:35:17.067Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/ast.ExampleText.html</loc>
-    <lastmod>2026-12-17T19:35:17.091Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Builder.build.html</loc>
-    <lastmod>2026-12-17T19:35:17.074Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/Builder.html</loc>
-    <lastmod>2026-12-17T19:35:17.073Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.Doc.html</loc>
-    <lastmod>2026-12-17T19:35:17.084Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/api/Builder.write_doc_pages.html</loc>
+    <lastmod>2026-12-17T20:11:48.811Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/layout.Layout.html</loc>
-    <lastmod>2026-12-17T19:35:17.080Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/ast.ExampleCode.html</loc>
-    <lastmod>2026-12-17T19:35:17.091Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.Page.html</loc>
-    <lastmod>2026-12-17T19:35:17.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.render_header.html</loc>
-    <lastmod>2026-12-17T19:35:17.069Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/convert_inventory.html</loc>
-    <lastmod>2026-12-17T19:35:17.079Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.DocFunction.html</loc>
-    <lastmod>2026-12-17T19:35:17.085Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/layout.ChoicesChildren.html</loc>
-    <lastmod>2026-12-17T19:35:17.089Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.818Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/layout.Section.html</loc>
-    <lastmod>2026-12-17T19:35:17.081Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.820Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/create_inventory.html</loc>
+    <lastmod>2026-12-17T20:11:48.815Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.Doc.html</loc>
+    <lastmod>2026-12-17T20:11:48.824Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/layout.DocClass.html</loc>
-    <lastmod>2026-12-17T19:35:17.086Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/ast.DocstringSectionSeeAlso.html</loc>
-    <lastmod>2026-12-17T19:35:17.089Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.828Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.render.html</loc>
-    <lastmod>2026-12-17T19:35:17.068Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/get_object.html</loc>
-    <lastmod>2026-12-17T19:35:17.064Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/api/ast.DocstringSectionNotes.html</loc>
-    <lastmod>2026-12-17T19:35:17.090Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.798Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/api/blueprint.html</loc>
-    <lastmod>2026-12-17T19:35:17.062Z</lastmod>
+    <lastmod>2026-12-17T20:11:48.788Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/dev-snippets.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/api/Builder.write_sidebar.html</loc>
+    <lastmod>2026-12-17T20:11:48.812Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/advanced-layouts.html</loc>
-    <lastmod>2026-12-17T19:34:40.357Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/api/ast.DocstringSectionNotes.html</loc>
+    <lastmod>2026-12-17T20:11:48.834Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/extra-build-sequence.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/api/Builder.html</loc>
+    <lastmod>2026-12-17T20:11:48.806Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/get_object.html</loc>
+    <lastmod>2026-12-17T20:11:48.792Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.Page.html</loc>
+    <lastmod>2026-12-17T20:11:48.820Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/Builder.build.html</loc>
+    <lastmod>2026-12-17T20:11:48.809Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/convert_inventory.html</loc>
+    <lastmod>2026-12-17T20:11:48.816Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/tutorials/index.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/get-started/dev-renderers.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/crossrefs.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/get-started/interlinks.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
   </url>
   <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/overview.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/docstring-examples.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sciris.github.io/quartopydoc/get-started/sidebar.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <loc>https://sciris.github.io/quartopydoc/get-started/basic-content.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/get-started/dev-prepare.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/architecture.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/sidebar.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/get-started/basic-docs.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/crossrefs.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/dev-big-picture.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/dev-dataclasses.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/qpyd-cli.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/advanced-layouts.html</loc>
+    <lastmod>2026-12-17T20:11:21.899Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/interlinks-autolink.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/extending.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/dev-snippets.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/docstring-examples.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/docstring-style.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
   </url>
   <url>
     <loc>https://sciris.github.io/quartopydoc/get-started/dev-docstrings.html</loc>
-    <lastmod>2026-12-17T19:34:40.358Z</lastmod>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/overview.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/basic-building.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/get-started/extra-build-sequence.html</loc>
+    <lastmod>2026-12-17T20:11:21.900Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/about.html</loc>
+    <lastmod>2026-12-17T20:11:21.896Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/Builder.from_quarto_config.html</loc>
+    <lastmod>2026-12-17T20:11:48.807Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.DocModule.html</loc>
+    <lastmod>2026-12-17T20:11:48.827Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.ChoicesChildren.html</loc>
+    <lastmod>2026-12-17T20:11:48.832Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.signature.html</loc>
+    <lastmod>2026-12-17T20:11:48.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/ast.ExampleCode.html</loc>
+    <lastmod>2026-12-17T20:11:48.836Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/ast.DocstringSectionSeeAlso.html</loc>
+    <lastmod>2026-12-17T20:11:48.833Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.Item.html</loc>
+    <lastmod>2026-12-17T20:11:48.831Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.SectionElement.html</loc>
+    <lastmod>2026-12-17T20:11:48.822Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.Link.html</loc>
+    <lastmod>2026-12-17T20:11:48.829Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/ast.ExampleText.html</loc>
+    <lastmod>2026-12-17T20:11:48.837Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/index.html</loc>
+    <lastmod>2026-12-17T20:11:48.777Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.render_header.html</loc>
+    <lastmod>2026-12-17T20:11:48.800Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/collect.html</loc>
+    <lastmod>2026-12-17T20:11:48.790Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.summarize.html</loc>
+    <lastmod>2026-12-17T20:11:48.802Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.render_annotation.html</loc>
+    <lastmod>2026-12-17T20:11:48.799Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/MdRenderer.html</loc>
+    <lastmod>2026-12-17T20:11:48.797Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/Builder.write_index.html</loc>
+    <lastmod>2026-12-17T20:11:48.810Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/Auto.html</loc>
+    <lastmod>2026-12-17T20:11:48.786Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.DocFunction.html</loc>
+    <lastmod>2026-12-17T20:11:48.825Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sciris.github.io/quartopydoc/api/layout.DocAttribute.html</loc>
+    <lastmod>2026-12-17T20:11:48.826Z</lastmod>
   </url>
 </urlset>
