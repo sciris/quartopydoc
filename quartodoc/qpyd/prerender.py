@@ -129,14 +129,15 @@ def customize_aliases(mod_name=None, json_path="objects.json"):
         if len(parts) < 3 or parts[0] != mod_name:
             continue
         # Each package on the path that also has the object, e.g. pkg.Obj and pkg.sub.Obj
-        # from pkg.sub.module.Obj, if the shorter name is the same object
+        # from pkg.sub.module.Obj, if the shorter name is the same object: any run of
+        # levels can be left out (pkg.Obj from pkg.sub.module.Obj too)
         for i in range(1, len(parts) - 1):
             prefix = ".".join(parts[:i])
-            if i == 1 and parts[i + 1] not in mod_items: # Quick check for the top level
-                continue
-            alias = f"{prefix}.{'.'.join(parts[i + 1:])}"
-            if alias not in names:
-                if _same(alias, item["name"]):
+            for j in range(i + 1, len(parts)):
+                if i == 1 and parts[j] not in mod_items: # Quick check for the top level
+                    continue
+                alias = f"{prefix}.{'.'.join(parts[j:])}"
+                if alias not in names and _same(alias, item["name"]):
                     dup = sc.dcp(item)
                     dup["name"] = alias
                     dups.append(dup)
